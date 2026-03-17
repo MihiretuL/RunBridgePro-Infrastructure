@@ -27,18 +27,16 @@ Before installing **Active Directory Domain Services (AD DS)**, the network conf
 The internal network uses the following subnet:
 This means:
 
-- **192.168.10** → Network portion  
-- **Last 8 bits** → Host addresses  
+- **192.168.10** → Network portion
+- **Last 8 bits** → Host addresses
 
 Total usable hosts: `192.168.10.1 – 192.168.10.254`
-
 
 ---
 
 # 3. Default Gateway
 
 The first available IP address in the network was assigned to the gateway: `192.168.10.1`
-
 
 This gateway connects the internal network to the router.
 
@@ -49,8 +47,8 @@ This gateway connects the internal network to the router.
 To maintain an organized infrastructure, the following IP ranges were reserved.
 
 ### Infrastructure Devices
-`192.168.10.2 – 192.168.10.20`
 
+`192.168.10.2 – 192.168.10.20`
 
 Used for:
 
@@ -87,10 +85,9 @@ Default Gateway: 192.168.10.1
 Preferred DNS: 192.168.10.10
 Alternate DNS: 127.0.0.1
 
-
 The Domain Controller is also responsible for **DNS resolution for the internal domain**.
 
-![DC IP Config](images/DC_ip_config.png)
+![DC IP Config](/images/DC_ip_config.png)
 
 ---
 
@@ -106,10 +103,9 @@ Subnet Mask: 255.255.255.0
 Default Gateway: 192.168.10.1
 Preferred DNS: 192.168.10.10
 
-
 The workstation’s DNS points to the **Domain Controller**, allowing it to locate domain services.
 
-![Workstation IP Config](images/wks-01_ip_config.png)
+![Workstation IP Config](/images/wks-01_ip_config.png)
 
 ---
 
@@ -123,7 +119,6 @@ Steps:
 2. Promote server to **Domain Controller**
 3. Create new forest: **corp.runbridgepro.com**
 
-
 ---
 
 # 8. Joining Workstation to the Domain
@@ -134,6 +129,5 @@ Settings → About → Rename this PC (Advanced)
 → Select Domain
 → Enter: corp.runbridgepro.com
 → Authenticate with domain administrator
-
 
 After authentication, the workstation successfully joined the domain.
